@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: prabhakar2706/ledger-frontend:tagname:latest
+          image: prabhakar2706/ledger-frontend:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 4173
