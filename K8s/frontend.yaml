@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: YOUR_DOCKERHUB_USERNAME/ledger-frontend:latest
+          image: prabhakar2706/ledger-frontend:tagname:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 4173
